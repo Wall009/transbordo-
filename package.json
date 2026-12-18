@@ -1,0 +1,19 @@
+{
+  "name": "transbordo-aa-alternativa",
+  "version": "1.0.0",
+  "description": "Controle de transbordo: caçambas, triagem e saída de material - Grupo AA Alternativa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
